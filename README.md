@@ -90,8 +90,7 @@ advanced-rag-qa-bot/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/advanced-rag-qa-bot.git
-cd advanced-rag-qa-bot
+git clone https://github.com/Ridamgupta/advanced-rag-qa-bot.git
 ```
 
 ### 2. Install dependencies
