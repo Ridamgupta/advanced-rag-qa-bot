@@ -1,0 +1,13 @@
+langchain>=0.2,<1.0
+langchain-huggingface>=0.0.3
+langchain-community>=0.2
+langchain-text-splitters>=0.2
+langchain-experimental>=0.0.6
+llama-index>=0.11
+llama-index-embeddings-huggingface>=0.3
+llama-index-llms-huggingface>=0.4
+accelerate>=0.26
+faiss-cpu>=1.7
+sentence-transformers>=2.2
+streamlit>=1.30
+numpy>=1.24
